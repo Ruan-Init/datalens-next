@@ -2,7 +2,9 @@
 
 > Ferramenta profissional de análise de dados CSV — construída com **Next.js 16**, **TypeScript**, **Tailwind CSS**, **Recharts** e **Zustand**.
 
-![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)
+🌐 **Demo online:** https://datalens-next-ruan-inits-projects.vercel.app
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38bdf8?style=flat-square&logo=tailwindcss)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
